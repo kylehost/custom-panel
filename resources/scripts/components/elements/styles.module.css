@@ -1,0 +1,5 @@
+.screenBlock {
+    & h1 svg {
+        @apply size-[1em];
+    }
+}

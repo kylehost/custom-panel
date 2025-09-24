@@ -1,0 +1,54 @@
+/* shamelessly stolen from https://blog.logrocket.com/creating-custom-css-range-slider-javascript-upgrades/ */
+
+.slider {
+    @apply mt-2;
+
+    /* removing default appearance */
+    -webkit-appearance: none;
+    appearance: none;
+    /* creating a custom design */
+    width: 100%;
+    cursor: pointer;
+    outline: none;
+    /*  slider progress trick  */
+    overflow: hidden;
+    border-radius: 16px;
+
+    /* Track: webkit browsers */
+    &::-webkit-slider-runnable-track {
+        height: 15px;
+        background: rgb(var(--color-gray-700));
+    }
+
+    /* Track: Mozilla Firefox */
+    &::-moz-range-track {
+        height: 22px;
+        background: rgb(var(--color-gray-700));
+    }
+
+    /* Thumb: webkit */
+    &::-webkit-slider-thumb {
+        /* removing default appearance */
+        -webkit-appearance: none;
+        appearance: none;
+        /* creating a custom design */
+        height: 15px;
+        width: 15px;
+        background-color: rgb(var(--color-blue-50));
+        border-radius: 50%;
+        border: 2px solid rgb(var(--color-blue-500));
+        /*  slider progress trick  */
+        box-shadow: calc(-100vw - 15px / 2) 0 0 100vw rgb(var(--color-blue-500));
+    }
+
+    /* Thumb: Firefox */
+    &::-moz-range-thumb {
+        height: 15px;
+        width: 15px;
+        background-color: #fff;
+        border-radius: 50%;
+        border: 3px solid rgb(var(--color-blue-500));
+        /*  slider progress trick  */
+        box-shadow: calc(-100vw - 15px / 2) 0 0 100vw rgb(var(--color-blue-500));
+    }
+}

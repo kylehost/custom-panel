@@ -1,0 +1,15 @@
+.table {
+    @apply w-full;
+
+    & td, & th {
+        @apply py-4;
+    }
+
+    & thead th {
+        @apply text-left font-header;
+    }
+
+    & tbody tr {
+        @apply border-t border-gray-700;
+    }
+}

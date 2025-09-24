@@ -1,0 +1,24 @@
+.schedulesTable {
+    @apply w-full mt-8;
+
+    & td, & th {
+        @apply py-4;
+    }
+
+    & thead th {
+        @apply font-header text-left;
+    }
+
+    & tbody > a {
+        @apply table-row border-t border-gray-700;
+        vertical-align: inherit;
+    }
+}
+
+.taskIcon {
+    @apply px-4;
+
+    & > svg {
+        @apply w-6 h-6;
+    }
+}

@@ -1,0 +1,82 @@
+.navigation {
+    @apply flex flex-col flex-1 overflow-auto transition-all duration-150;
+
+    & > h3 {
+        @apply text-gray-400 text-sm;
+    }
+
+    /* shared styling */
+    & > a {
+        @apply flex gap-2 items-center w-full text-gray-200;
+        @apply transition-all duration-150;
+
+        & > svg {
+            @apply w-6 h-6;
+        }
+    }
+
+    &:not(.dot) > a {
+        &:global(.active) {
+            @apply font-bold text-blue-50 bg-blue-700;
+        }
+
+        &:hover:not(:global(.active)) {
+            @apply bg-blue-700/50;
+        }
+    }
+
+    &.blurred:not(.dot) > a {
+        &:global(.active) {
+            @apply bg-blue-600/65;
+        }
+
+        &:hover:not(:global(.active)) {
+            @apply bg-blue-700/30;
+        }
+    }
+
+    /* full style */
+    &.full > h3 {
+        @apply mt-4 mb-2 px-8;
+    }
+
+    &.full > a {
+        @apply px-8 py-3;
+    }
+
+    /* pill style */
+    &.pill {
+        @apply px-4 gap-2;
+    }
+
+    &.pill > h3 {
+        @apply mt-4 px-4;
+    }
+
+    &.pill > a {
+        @apply py-2 px-4 rounded-3xl;
+    }
+
+    /* dot style */
+    &.dot {
+        @apply px-4 gap-2;
+    }
+
+    &.dot > h3 {
+        @apply mt-4 px-4;
+    }
+
+    &.dot > a {
+        @apply py-2 px-4 rounded-3xl relative;
+
+        @apply before:size-2 before:absolute before:left-0 before:bg-transparent before:transition-all before:duration-150 before:rounded-full;
+
+        &:global(.active) {
+            @apply px-6 before:left-2 before:bg-blue-500 font-bold;
+        }
+
+        &:hover:not(:global(.active)) {
+            @apply px-6 before:left-2 before:bg-blue-500/50;
+        }
+    }
+}

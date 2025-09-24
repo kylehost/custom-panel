@@ -1,0 +1,5 @@
+.footerContent {
+  & a {
+    @apply no-underline hover:text-neutral-300;
+  }
+}

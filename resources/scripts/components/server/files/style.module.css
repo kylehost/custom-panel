@@ -1,0 +1,13 @@
+.details {
+    @apply border-t border-gray-700 hover:bg-gray-700/30 transition-colors duration-100;
+    @apply table-row;
+    vertical-align: inherit;
+
+    & td {
+        @apply py-2;
+    }
+}
+
+.iconContainer > svg {
+    @apply w-6 h-6;
+}

@@ -1,0 +1,17 @@
+.userTable {
+    @apply w-full mt-8;
+
+    & > tbody {
+        @apply flex flex-col md:table-row-group;
+    }
+
+    & td {
+        @apply md:py-4;
+    }
+
+    & tr {
+        @apply border-t border-gray-700 first:border-t-0 grid py-4 md:table-row;
+        gap: 0.5rem 1rem;
+        grid-template-columns: 40px auto auto;
+    }
+}

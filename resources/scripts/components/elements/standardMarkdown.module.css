@@ -1,0 +1,5 @@
+.markdownContent {
+    ul {
+        @apply list-disc ml-6;
+    }
+}
